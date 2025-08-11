@@ -23,7 +23,6 @@ The system consists of three main components:
 
 - Python 3.8+
 - YOLOv10m model file (`best.pt`)
-- Available in the Google Drive (https://drive.google.com/file/d/1z_GupfvTG6iPvGMafr9k33MDPwTKkkBR/view?usp=drive_link)
 - Google Cloud credentials
 - Streamlit
 - FastAPI (for API endpoint)
